@@ -1,0 +1,37 @@
+{
+  "title": "Hey Cutie",
+  "description": "",
+  "tags": [],
+  "sourceFile": "Hey Cutie.mp4",
+  "segmentTime": 3,
+  "subtitles": [
+    {
+      "id": "indonesian",
+      "lang": "id",
+      "label": "Indonesia",
+      "file": "subs/indonesian.vtt",
+      "sourceFile": "Hey Cutie.Indonesian.srt",
+      "cues": 1612,
+      "default": true
+    },
+    {
+      "id": "indonesian_original_forced",
+      "lang": "id",
+      "label": "Indonesia (Original Forced)",
+      "file": "subs/indonesian_original_forced.vtt",
+      "sourceFile": "Hey Cutie.Indonesian [Original] (forced).srt",
+      "cues": 71,
+      "default": false
+    },
+    {
+      "id": "english",
+      "lang": "en",
+      "label": "English",
+      "file": "subs/english.vtt",
+      "sourceFile": "Hey Cutie.English.srt",
+      "cues": 1298,
+      "default": false
+    }
+  ],
+  "createdAt": "2026-12-18T11:53:48Z"
+}
